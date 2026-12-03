@@ -1,0 +1,23 @@
+<svg width="520" height="640" viewBox="0 0 520 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lab-shell" x1="260" y1="0" x2="260" y2="640" gradientUnits="userSpaceOnUse"><stop stop-color="#20384F"/><stop offset="1" stop-color="#122337"/></linearGradient>
+    <linearGradient id="saffron" x1="65" y1="106" x2="456" y2="468" gradientUnits="userSpaceOnUse"><stop stop-color="#E89B45"/><stop offset="1" stop-color="#F4C37B"/></linearGradient>
+    <filter id="lab-shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#152535" flood-opacity=".28"/></filter>
+  </defs>
+  <rect x="4" y="4" width="512" height="632" rx="44" fill="url(#lab-shell)" stroke="#DCE7EF" stroke-opacity=".3" stroke-width="8"/>
+  <rect x="26" y="26" width="468" height="588" rx="34" fill="#FAF9F6"/>
+  <rect x="26" y="26" width="468" height="134" rx="34" fill="#192D43"/>
+  <rect x="196" y="14" width="128" height="22" rx="11" fill="#0E1E2E"/>
+  <text x="54" y="70" fill="#FFFFFF" font-family="Manrope, Arial, sans-serif" font-size="17" font-weight="700">RealWorld Lab</text>
+  <text x="54" y="96" fill="#C7D5DF" font-family="Manrope, Arial, sans-serif" font-size="11">Practice safely with fictional data.</text>
+  <rect x="358" y="60" width="104" height="28" rx="14" fill="#E6EBE4"/><circle cx="376" cy="74" r="7" fill="#476F96"/><path d="M373 74L376 77L381 71" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="389" y="78" fill="#192D43" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700">Practice mode</text>
+  <text x="54" y="205" fill="#202B33" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700">Digital payment practice</text>
+  <text x="54" y="228" fill="#6B7881" font-family="Manrope, Arial, sans-serif" font-size="11">Review before you confirm.</text>
+  <rect x="54" y="254" width="412" height="168" rx="24" fill="white" stroke="#DCE7EF" filter="url(#lab-shadow)"/>
+  <text x="80" y="288" fill="#6B7881" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700">RECIPIENT</text>
+  <text x="80" y="315" fill="#202B33" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700">Meera Patel</text>
+  <text x="80" y="337" fill="#6B7881" font-family="Manrope, Arial, sans-serif" font-size="10">Demo account · fictional data</text>
+  <path d="M80 365H440" stroke="#DCE7EF"/><text x="80" y="395" fill="#6B7881" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700">AMOUNT</text><text x="440" y="395" fill="#202B33" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">₹ 1,250</text>
+  <rect x="54" y="448" width="412" height="72" rx="20" fill="url(#saffron)"/><text x="80" y="477" fill="#192D43" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="700">YUKTI GUARD</text><text x="80" y="501" fill="#192D43" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700">Pause. Check. Then decide.</text><circle cx="426" cy="484" r="18" fill="#192D43" fill-opacity=".16"/><path d="M426 473L434 476V483C434 489 430 493 426 495C422 493 418 489 418 483V476L426 473Z" stroke="#192D43" stroke-width="1.7"/><path d="M422 483L425 486L431 479" stroke="#192D43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="567" fill="#6B7881" font-family="Manrope, Arial, sans-serif" font-size="10">Nothing leaves the learning environment.</text><rect x="54" y="580" width="164" height="8" rx="4" fill="#DCE7EF"/><rect x="54" y="580" width="110" height="8" rx="4" fill="#476F96"/>
+</svg>

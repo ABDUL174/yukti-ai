@@ -1,0 +1,15 @@
+<svg width="188" height="44" viewBox="0 0 188 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">YUKTI AI</title>
+  <desc id="desc">YUKTI AI logo</desc>
+  <defs>
+    <linearGradient id="yukti-mark" x1="4" y1="4" x2="35" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="0.52" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="40" height="40" rx="14" fill="url(#yukti-mark)"/>
+  <path d="M12.5 14.5L22 24L31.5 14.5M22 24V33" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="11.5" r="2" fill="white"/>
+  <text x="53" y="28" fill="white" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.7">YUKTI AI</text>
+</svg>
